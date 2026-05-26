@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Mascotas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Registro de Mascotas</h1>
+
+    <form id="formMascota">
+
+        <input type="text" id="nombre" placeholder="Nombre" required>
+
+        <input type="text" id="tipo" placeholder="Tipo" required>
+
+        <input type="number" id="edad" placeholder="Edad" required>
+
+        <button type="submit">Registrar</button>
+
+    </form>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Tipo</th>
+                <th>Edad</th>
+            </tr>
+        </thead>
+
+        <tbody id="tablaMascotas">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
